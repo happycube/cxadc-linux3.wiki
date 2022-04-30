@@ -4,9 +4,9 @@ There are many companies that used the CX2388x line of chips over the 2000s howe
 
 As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & Y GND it's recommended to get or make a breakout cable if you wish to use this input however be wary of cheep "for CCTV" sellers with badly wired cables.
 
-![](assets/images/cables/S-Video-Wireing-Diagram.PNG)
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Wireing-Diagram-Wikipedia.PNG)
 
-![](assets/images/cables/S-Video-Male-BNC-Female.png)
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Male-BNC-Female.png)
 
 # Current PCIe Cards:
 
