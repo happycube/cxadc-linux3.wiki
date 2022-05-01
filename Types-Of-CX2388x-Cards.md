@@ -1,5 +1,7 @@
 There are many companies that used the CX2388x line of chips over the 2000s however with the advent of better hardware but massive old Stock chips today have been re-flowed and or taken from old stock to make the wildly available variants we have today.
 
+**Note!** cx23885 and cx23888 are incompatible chips.
+
 # S-Video Y Adapters
 
 As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & Y GND it's recommended to get or make a breakout cable if you wish to use this input however be wary of cheep "for CCTV" sellers with badly wired cables.
@@ -74,3 +76,11 @@ Picture Frout:
 
 Picture Back:
 ![](assets/images/CX-Cards/)
+
+## PixelView PlayTV Pro Ultra
+
+Picture's
+
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/PixelView-PlayTV-Pro-Ultra-Low-Res.jpg)
+
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/PixelView-PlayTV-Pro-Ultra-Low-Res2.jpg)
