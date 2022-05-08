@@ -31,10 +31,9 @@ Tony's Notes:
 [DD86 Discord Post](https://discord.com/channels/665557267189334046/782578245408653313/972013849345679390)
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Mods-&-Notes/White-Card-Board-Use.png)
+(thanks to ali1234 for the base part of this image).
 
 The white card has VMUX0 and VMUX1 circuits tied together.  this is going to produce poorer results with the RCA jack input, that is why i said with white card, use vmux2 and svideo breakout cable (if you aren't modding).  It has both sets of capacitors and terminators involved in the circuit.  
-
-(thanks to @ali1234  for the base part of this image).
 
 Image on the right side,  follow the red arrows from the RCA input, when you get to C53 note that just before that, is a trace that goes up to C31. When C31 is absent, this is a dead end and doesn't do anything (like on this green card).  When C31 is present, it adds the flow for all those other arrows back into the vmux0 circuit.  The extra termination and filter caps will bleed some signal and can cause more reflections.
 
