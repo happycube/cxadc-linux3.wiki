@@ -12,21 +12,6 @@ As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & 
 
 # Current PCIe Cards:
 
-# CX CX23800
-
-Front:
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800-Front-Medium-Res.png)
-
-Back:
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800-Back-Low-Res.png)
-
-An 2022 Discovered Verient having an small form factor SMD XTAL OSC2 crystal type
-
-Conexant Chip: CX23800-117
-PCIe 1x Bridge: ITE IT8892E 1228-FXA SC00AB
-
- Note the
-
 ## CX White Card (RCA, S-Video)
 https://www.aliexpress.com/item/1005003461248897.html
 
@@ -46,6 +31,7 @@ Tony's Notes:
 [DD86 Discord Post](https://discord.com/channels/665557267189334046/782578245408653313/972013849345679390)
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Mods-&-Notes/White-Card-Board-Use.png)
+
 (thanks to ali1234 for the base part of this image).
 
 The white card has VMUX0 and VMUX1 circuits tied together.  this is going to produce poorer results with the RCA jack input, that is why i said with white card, use vmux2 and svideo breakout cable (if you aren't modding).  It has both sets of capacitors and terminators involved in the circuit.  
@@ -83,6 +69,21 @@ Picture Frout:
 
 Picture Back:
 ![](assets/images/CX-Cards/)
+
+## CX CX23800 (Blue Board, RCA, S-Video)
+
+An 2022 Discovered Verient, with more tested needed and costing 2x more then most CX cards at the 60-75USD range these cards also have raw capture modes and are being tested so far with good results.
+
+Conexant Chip: CX23800-117
+PCIe 1x Bridge: ITE IT8892E 1228-FXA SC00AB
+
+Note: These cards use the small form factor SMD XTAL OSC2 crystal typ
+
+Front:
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800-Front-Medium-Res.png)
+
+Back:
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800-Back-Low-Res.png)
 
 # The CX PCI Cards
 
