@@ -52,10 +52,10 @@ PCIe 1x Bridge:
 The typical CX Blue card uses the CX23880-19 chips with the Asmedia PCI to PCIe bridge chipset, first found to use RF standard BNC connections and was considered the de-facto user convenient card but on some newer purchases, ITE bridges have been discovered.
 
 Picture Frout:
-![](assets/images/CX-Cards/CX-Blue-High-Res-Front-Sony-ILCE-7RM3-2022.05.20-23.10.32.png)
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/CX-Blue-High-Res-Front-Sony-ILCE-7RM3-2022.05.20-23.10.32.png)
 
 Picture Back:
-![](assets/images/CX-Cards/CX-Blue-Back-High-Res-Sony-ILCE-7RM3-2022.05.20-22.52.59.png)
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/CX-Blue-Back-High-Res-Sony-ILCE-7RM3-2022.05.20-22.52.59.png)
 
 ## CX Green Card (RCA, RCA, S-Video)
 
@@ -65,10 +65,10 @@ Conexant Chip: CX23880-19
 PCIe 1x Bridge: ITE IT8892E 1222-FXA NCEAAB
 
 Picture Frout:
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards//CX-Green-Top-Ali1234-High-Res-vt600-top.png)
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/WEB-CX-Green-Top-Ali1234-High-Res-vt600-top.png)
 
 Picture Back:
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/CX-Green-Back-Ali1234-High-Res-vt600-bottom.png)
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/WEB-CX-Green-Back-Ali1234-High-Res-vt600-bottom.png)
 
 Image Credit: Ali1234
 
