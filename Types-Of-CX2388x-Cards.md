@@ -18,9 +18,15 @@ https://www.amazon.com/dp/B09VB9TS89/ - Dupont to Female BNC
 
 https://www.amazon.com/dp/B09VBC7611/ - Dupont Male BNC
 
+<<<<<<< HEAD
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Female-BNC.png)
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Male-BNC.png)
+=======
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Female-BNC)
+
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Male-BNC)
+>>>>>>> 9604a3ec7a7fc647a645cc6a183fe5a08ef77343
 
 # Current PCIe Cards:
 
