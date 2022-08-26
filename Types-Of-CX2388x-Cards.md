@@ -33,7 +33,7 @@ PCIe 1x Bridge: ITE IT8893E 1228-FXA SC008B
 
 The first "new variant" card that was found to have the ITE IT8893E 1228-FXA SC008B bridge chips that allowed for greater compatibility with older hardware, however in testing it was also found this card has the CX23883-39 chips due to a said version of the chip having less ability its thought that this factor is what has allowed these chips to provide a cleaner capture of RF signals from less hardware = less electrical self noise.
 
-Picture Frout:
+Picture Front:
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/CX-Card-White-Frount-Low-Res-2022.04.27-16.50.54.jpg)
 
 Picture Back:
@@ -118,7 +118,7 @@ Picture Back:
 
 Conexant Chip: CX23881-39
 
-Picture Frout:
+Picture Front:
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/WinFast-DVT2000H-Low-Res.jpg)
 
 Picture Back:

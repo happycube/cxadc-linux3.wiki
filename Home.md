@@ -4,7 +4,7 @@ Welcome to the cxadc modifyed driver wiki!
 
 This is the CXADC Wiki maintained primarily by [harrypm](https://github.com/harrypm) (harry@opcomedia.com), Inside this wiki and its pages, you will find genaral informationm alongside technical guidance and notations for modifying CX cards.
 
-# Consept of CXADC
+# Concept of CXADC
 
 Practically all TV/Multimedia decoder chips have Analogue to Digital conversion in real-time onboard as video chips conform to 4fsc 14.3Mhz NTSC and 17.9Mhz PAL in 16-bit samples standard, for the most part, this makes them perfect for SDR and other applications.
 
