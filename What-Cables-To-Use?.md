@@ -1,6 +1,12 @@
+# Tape & LaserDisk Capture 
+
+As with all analogue or digital signals **more cable = lower signal** so the recommended cable length is 30-50cm or 12-30" 
+
+If you are forced to use 1-2m+ of cabling then it's recommended to use an amplifier. 
+
 # S-Video Y Adapters
 
-As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & Y GND it's recommended to get or make a breakout cable if you wish to use this input however be wary of cheep "for CCTV" sellers with badly wired cables.
+As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & Y GND it's recommended to get or make a breakout cable if you wish to use this input however be wary of cheap "for CCTV" sellers with badly wired cables.
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Wireing-Diagram-Wikipedia.PNG)
 
