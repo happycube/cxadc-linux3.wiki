@@ -12,6 +12,12 @@ As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & 
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Male-BNC-Female.png)
 
+# BNC Cables & Probes 
+
+[BNC Algator](https://www.aliexpress.com/item/4000026701711.html?) / [BNC Hook](https://www.aliexpress.com/item/33061527421.html?) / [BNC Standard](https://www.aliexpress.com/item/1005003950007418.html?)
+
+[BNC Banana](https://www.aliexpress.com/item/4000068675886.html?) + [Banana Pin Probes](https://www.aliexpress.com/item/1005001626256474.html?)
+
 # Dupont Pin Cables
 
 For RF capture of some devices, some have standard pins such as test headers on LD or VHS players for example.
@@ -23,3 +29,4 @@ https://www.amazon.com/dp/B09VBC7611/ - Dupont Male BNC
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Female-BNC.jpg)
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Male-BNC.jpg)
+
