@@ -1,3 +1,7 @@
+## Genaral Information
+
+- [Types of CX Cards](https://github.com/happycube/cxadc-linux3/wiki/Types-Of-CX2388x-Cards)
+
 ## Purchase 
 
 - [Links To Buy CX Cards](https://github.com/happycube/cxadc-linux3#where-to-find-current-pcie-1x-cx2388x-cards--notes)
