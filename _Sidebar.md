@@ -10,7 +10,7 @@
 
 - [Hardware](Hardware-Installation)
 - [Software](https://github.com/happycube/cxadc-linux3#getting-started--installation)
-- [Cables & Adapters](What-Cables-To-Use)
+- [Cables & Adapters](https://github.com/happycube/cxadc-linux3/wiki/What-Cables-To-Use%3F)
 
 ## Upgrades & Modifications 
 
