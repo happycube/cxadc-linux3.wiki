@@ -1,6 +1,7 @@
 ## Genaral Information
 
 - [Types of CX Cards](https://github.com/happycube/cxadc-linux3/wiki/Types-Of-CX2388x-Cards)
+- [FLAC Compression Guide](https://github.com/happycube/cxadc-linux3/wiki/FLAC-Compression-Guide)
 
 ## Purchase 
 
