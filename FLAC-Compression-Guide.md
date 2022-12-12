@@ -46,8 +46,8 @@ The convention used for FLAC compression is sample rate divided by 1000 so the r
 
 28636 for 28.6mhz 8-bit  (8fsc NTSC)
 
-14318 for 14.3mhz 16-bit (10fsc NTSC)
-
 35795 for 35.7mhz 8-bit  (4fsc NTSC)
+
+14318 for 14.3mhz 16-bit (10fsc NTSC)
 
 17898 for 17.3mhz 16-bit (5fsc NTSC)
