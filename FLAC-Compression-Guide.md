@@ -44,10 +44,10 @@ Thanks to Tony we have several [re-sampling scripts](https://github.com/tandersn
 
 The convention used for FLAC compression is sample rate divided by 1000 so the rates are as such.
 
-28636 28mhz   8-bit  (8fsc NTSC)
+28636 for 28.6mhz 8-bit  (8fsc NTSC)
 
-14318 14.3mhz 16-bit (10fsc PAL)
+14318 for 14.3mhz 16-bit (10fsc NTSC)
 
-35795 35mhz   8-bit  (4fsc NTSC)
+35795 for 35.7mhz 8-bit  (4fsc NTSC)
 
-17898 17.3mhz 16-bit (4fsc PAL)
+17898 for 17.3mhz 16-bit (5fsc NTSC)
