@@ -42,7 +42,7 @@ Thanks to Tony we have several [re-sampling scripts](https://github.com/tandersn
 
 # Rounded sample rates for FLAC 
 
-**Note:** the Fsc rate of the CX Chips output is based on the NTSC composite spec, though this does not really apply to the RF capture side of things whether you're capturing an NTSC or PAL signal, it's just noted due to VHS-Decode having the `-f 8fsc`,`-f 10fsc`, `-f 5fsc` & `-f 4fsc`sample rate input frequency options.
+**Note:** the Fsc rate of the CX Chips output is based on the NTSC composite spec, though this does not really apply to the RF capture side of things whether you're capturing an NTSC or PAL signal, it's just noted due to VHS-Decode having the `-f 8fsc` `-f 10fsc` `-f 5fsc` `-f 4fsc` sample rate input frequency options.
 
 The convention used for FLAC compression is raw sample rate divided by 1000 so the rates are as such.
 
