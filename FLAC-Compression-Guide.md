@@ -24,7 +24,7 @@ Capture + FLAC in real time may cause dropped samples if used on older lower end
 
     sudo sox -r 14318 -b 16 -c 1 -e unsigned -t raw /dev/cxadc0 -t raw - | flac --fast -16 --sample-rate=14318 --sign=unsigned --channels=1 --endian=little --bps=16 --blocksize=65535 --lax -f - -o media-name-17.3mhz-16bit-cx-card.flac
 
-# Post FLAC compression:
+# Post Capture FLAC compression:
 
 ## 28mhz 8-bit
 
