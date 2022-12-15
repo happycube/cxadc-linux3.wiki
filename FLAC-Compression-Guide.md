@@ -4,7 +4,9 @@ You may add the `--ogg` flag but due to a recent update to FLAC, this is no long
 
 **Replace "media-name" with what you want to name your recording**, data information is already added to the output for convenience.
 
-# Realtime FLAC compression:
+Capture + FLAC in real time may cause dropped samples if used on older lower end systems or slow storage devices.
+
+# Realtime Capture & FLAC compression:
 
 ## 28mhz 8-bit 
 
