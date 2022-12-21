@@ -1,4 +1,4 @@
-# Tape & LaserDisk Capture 
+# Tape & LaserDisc RF Capture 
 
 As with all analogue or digital signals **more cable = lower signal** so the recommended cable length is 30-50cm or 12-30" 
 
