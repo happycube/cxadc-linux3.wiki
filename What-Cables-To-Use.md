@@ -1,0 +1,41 @@
+# Tape & LaserDisk Capture 
+
+As with all analogue or digital signals **more cable = lower signal** so the recommended cable length is 30-50cm or 12-30" 
+
+If you are forced to use 1-2m+ of cabling then it's generally recommended to use an amplifier. 
+
+# S-Video Y Adapters
+
+As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & Y GND it's recommended to get or make a breakout cable if you wish to use this input however be wary of cheap "for CCTV" sellers with badly wired cables.
+
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Wireing-Diagram-Wikipedia.PNG)
+
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Male-BNC-Female.png)
+
+
+# BNC Cables & Probes 
+
+[S-Video to BNC Male](https://www.aliexpress.com/item/32827376550.html)
+
+[S-Video to BNC Y/C Male](https://www.aliexpress.com/item/1005003333398231.html)
+
+[S-Video to BNC Y/C Female](https://www.aliexpress.com/item/4000285983771.html)
+
+[RCA to BNC](https://www.aliexpress.com/item/4000552892790.html)
+
+[BNC Algator](https://www.aliexpress.com/item/4000026701711.html?) / [BNC Hook](https://www.aliexpress.com/item/33061527421.html?) / [BNC Standard](https://www.aliexpress.com/item/1005003950007418.html?)
+
+[BNC Banana](https://www.aliexpress.com/item/4000068675886.html?) + [Banana Pin Probes](https://www.aliexpress.com/item/1005001626256474.html?)
+
+# Dupont Pin Cables
+
+For RF capture of some devices, some have standard pins such as test headers on LD or VHS players for example.
+
+https://www.amazon.com/dp/B09VB9TS89/ - Dupont to Female BNC
+
+https://www.amazon.com/dp/B09VBC7611/ - Dupont Male BNC
+
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Female-BNC.jpg)
+
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Male-BNC.jpg)
+

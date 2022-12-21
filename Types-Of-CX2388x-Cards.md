@@ -2,26 +2,6 @@ There are many companies that used the CX2388x line of chips over the 2000s howe
 
 **Note!** cx23885 and cx23888 are incompatible chips.
 
-# S-Video Y Adapters
-
-As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & Y GND it's recommended to get or make a breakout cable if you wish to use this input however be wary of cheep "for CCTV" sellers with badly wired cables.
-
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Wireing-Diagram-Wikipedia.PNG)
-
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Male-BNC-Female.png)
-
-# Dupont Pin Cables
-
-For RF capture of some devices, some have standard pins such as test headers on LD or VHS players for example.
-
-https://www.amazon.com/dp/B09VB9TS89/ - Dupont to Female BNC
-
-https://www.amazon.com/dp/B09VBC7611/ - Dupont Male BNC
-
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Female-BNC.jpg)
-
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Male-BNC.jpg)
-
 # Current PCIe Cards:
 
 ## CX White Card (RCA, S-Video)
