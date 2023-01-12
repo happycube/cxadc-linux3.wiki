@@ -6,11 +6,19 @@ If you are forced to use 1-2m+ of cabling then it's generally recommended to use
 
 # S-Video Y Adapters
 
-As the RF capture input on S-Video is normally tied to the Luminance or Y Pin & Y GND it's recommended to get or make a breakout cable if you wish to use this input however be wary of cheap "for CCTV" sellers with badly wired cables.
+RF capture on the S-Video connector uses the Luminance or Y Pin & Y GND it's recommended to get or make a breakout cable if you wish to use this input however be wary of cheap "for CCTV" sellers with terribly wired cables, it is ideal to solder your own if possible.
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Wireing-Diagram-Wikipedia.PNG)
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/S-Video-Male-BNC-Female.png)
+
+# RCA to BNC Replacement
+
+With 3 easy de-solder taps, you can replace the RCA connector and or add another input with BNC
+
+Uxcell Welding BNC Female Right Angle
+
+[AliExpress](https://www.aliexpress.com/item/32872810479.html) / [Amazon US](https://www.amazon.com/dp/B07F9WN3CJ) / [Amazon UK](https://www.amazon.co.uk/dp/B07F9WN3CJ/) / [eBay](https://www.ebay.com/itm/324731878335) / [Walmart Canada](https://www.walmart.ca/en/ip/PRD5NERLGP00LEU)
 
 # BNC Cables & Probes 
 
