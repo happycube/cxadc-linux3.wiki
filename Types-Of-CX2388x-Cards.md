@@ -4,6 +4,14 @@ There are many companies that used the CX2388x line of chips over the 2000s howe
 
 # Current PCIe Cards:
 
+PCIe card connector layout:
+
+The first (RCA or BNC) is vmux0
+
+The middle (RCA or BNC) is vmux1
+
+The last (S-Video) is vmux2
+
 ## CX White Card (RCA, S-Video)
 
 https://www.aliexpress.com/item/1005003461248897.html
