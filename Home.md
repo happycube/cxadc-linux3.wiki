@@ -1,21 +1,35 @@
-Welcome to the cxadc modifyed driver wiki!
+# Welcome to the cxadc modified driver wiki!
 
 # Summary
 
-This is the CXADC Wiki maintained primarily by [harrypm](https://github.com/harrypm) (harry@opcomedia.com), Inside this wiki and its pages, you will find general informationm alongside technical guidance and notations for modifying CX cards.
+This is the CXADC Wiki written and maintained by [Harry Munday](https://github.com/harrypm) (harry@opcomedia.com), Inside this wiki and its pages, you will find general information alongside technical guidance and notations for modifying CX Cards, and obtaining effective captures of signals with them.
 
 # Concept of CXADC
 
-Practically all TV/Multimedia decoder chips have Analogue to Digital conversion in real-time onboard as video chips conform to 4fsc 14.3Mhz NTSC and 17.9Mhz PAL in 16-bit samples standard, for the most part, this makes them perfect for SDR and other applications.
+Takes the cheep and common Conexant CX2388x series of video decoder/encoder chips found on PCI/PCIe TV/Capture cards and turns them into a SDR capture card via simple driver replacement.
 
-Thanks to this fact and that these chips have a "RAW16" testing mode to allow continuous raw samples to be output then captured.
+At deafult this is 28.6msps stock with 40msps possible on almost all cards via replacing a simple timing crystal (upto 54msps *possible*).
+
+Crystal Mhz = Max MSPS rate. (2x MSPS = 1Mhz of bandwith)
+
+These CX Chips have a testing mode called `RAW16` that allow continuous raw samples to be output to file this is how they are used as a SDR alongside there wide input range ment for CVBS/Broadcast signals.
 
 # Uses Of CXADC
 
-This opens up a large amount of data capture potential as a capture and review later oscilloscope or even more ambitious goals such as post decoding of raw signal data like in the [LD-Decode](https://github.com/happycube/ld-decode) & [VHS-Decode](https://github.com/oyvindln/vhs-decode) project's archiving media with absolute preservation, this is the main driving force for the continued advancement of this driver and the cheap hardware around it.
+* FM Media Capture
 
-# Limitations of CXADC
+* SDR Radio
 
-This driver is limited to 1 CX card per system, currently only [https://gitlab.com/jorgem-dev/cx88_sdr](https://gitlab.com/jorgem-dev/cx88_sdr) can do multi card capture.
+* Software Ossiliscope
 
-There is a stock driver for Windows we have yet to make a modifyed version for windows, however we hope to in the near future. 
+The driving force behind the continued develpment of the CXADC driver and testing/modifying of new PCIe cards is due to the [VHS-Decode](https://github.com/oyvindln/vhs-decode), [LD-Decode](https://github.com/happycube/ld-decode) and [HiFi-Decode](https://github.com/oyvindln/vhs-decode/wiki/003-Audio#hifi-decode-installation-and-usage) project's capturing raw FM signals off analouge media for full lossless archival.
+
+# Fetures and Limitations of CXADC
+
+This driver is currently limited to 8 CX Cards per system.
+
+The Driver supports both 8-bit and 16-bit sampling (10-bit ADC)
+
+Signal centering or DC offset control is supported.
+
+Windows support, currently there is **only** a raw driver for **Linux**, but we hope to make a version for Windows in the near future.
