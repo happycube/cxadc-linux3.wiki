@@ -26,7 +26,7 @@ The driving force behind the continued development of the CXADC driver and testi
 
 # Fetures and Limitations of CXADC
 
-This driver is currently limited to 8 CX Cards per system.
+This driver is currently limited to 256 CX Cards per system.
 
 The Driver supports both 8-bit and 16-bit sampling (10-bit ADC)
 
