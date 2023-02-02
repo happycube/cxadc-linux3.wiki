@@ -36,6 +36,8 @@ Uxcell Welding BNC Female Right Angle
 
 [BNC Banana](https://www.aliexpress.com/item/4000068675886.html?) + [Banana Pin Probes](https://www.aliexpress.com/item/1005001626256474.html?)
 
+**Make your own cables!** [RG316 Spools](https://www.aliexpress.com/item/32879309398.html?) / [BNC Male Connector](https://www.aliexpress.com/item/4000639917142.html?) [BNC Female Connector](https://www.aliexpress.com/item/1005001951826926.html?) / [S-Video Male Connector](https://cpc.farnell.com/pro-signal/psg01462/plug-4-pin-minidin-gold/dp/AV14920?st=4%20pin%20din%20plugs) / [S-Video Female Connector](https://cpc.farnell.com/pro-signal/psg01458/socket-mini-din-inline-4-pin/dp/AV14916?st=4%20pin%20din%20sockets)
+
 # Dupont Pin Cables
 
 For RF capture of some devices, some have standard header pins on LD or Sony VHS players for example.
