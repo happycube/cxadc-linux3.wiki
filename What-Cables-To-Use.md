@@ -18,17 +18,19 @@ With 3 easy de-solder taps, you can replace the RCA connector and or add another
 
 Uxcell Welding BNC Female Right Angle
 
-[AliExpress](https://www.aliexpress.com/item/32872810479.html) / [Amazon US](https://www.amazon.com/dp/B07F9WN3CJ) / [Amazon UK](https://www.amazon.co.uk/dp/B07F9WN3CJ/) / [eBay](https://www.ebay.com/itm/324731878335) / [Walmart Canada](https://www.walmart.ca/en/ip/PRD5NERLGP00LEU)
+[AliExpress](https://www.aliexpress.com/item/32872810479.html?) / [Amazon US](https://www.amazon.com/dp/B07F9WN3CJ) / [Amazon UK](https://www.amazon.co.uk/dp/B07F9WN3CJ/) / [eBay](https://www.ebay.com/itm/324731878335) / [Walmart Canada](https://www.walmart.ca/en/ip/PRD5NERLGP00LEU)
 
 # BNC Cables & Probes 
 
-[S-Video to BNC Male](https://www.aliexpress.com/item/32827376550.html)
+[S-Video to BNC Male](https://www.aliexpress.com/item/32827376550.html?)
 
-[S-Video to BNC Y/C Male](https://www.aliexpress.com/item/1005003333398231.html)
+[S-Video to BNC Y/C Male](https://www.aliexpress.com/item/1005003333398231.html?)
 
-[S-Video to BNC Y/C Female](https://www.aliexpress.com/item/4000285983771.html)
+[S-Video to BNC Y/C Female](https://www.aliexpress.com/item/4000285983771.html?)
 
-[RCA to BNC](https://www.aliexpress.com/item/4000552892790.html)
+[BNC to BNC Male](https://www.aliexpress.com/item/32530974771.html?)
+
+[RCA to BNC](https://www.aliexpress.com/item/4000552892790.html?)
 
 [BNC Algator](https://www.aliexpress.com/item/4000026701711.html?) / [BNC Hook](https://www.aliexpress.com/item/33061527421.html?) / [BNC Standard](https://www.aliexpress.com/item/1005003950007418.html?)
 
@@ -38,9 +40,9 @@ Uxcell Welding BNC Female Right Angle
 
 For RF capture of some devices, some have standard header pins on LD or Sony VHS players for example.
 
-Female or Male BNC to DuPont Male [AliExpress Link](https://www.aliexpress.com/item/1005004385167455.html)
+Female or Male BNC to DuPont Male [AliExpress Link](https://www.aliexpress.com/item/1005004385167455.html?)
 
-Female or Male BNC to DuPont Female [AliExpress Link](https://www.aliexpress.com/item/1005004394809131.html) & [Amazon US Link](https://www.amazon.com/dp/B09VB9TS89/)
+Female or Male BNC to DuPont Female [AliExpress Link](https://www.aliexpress.com/item/1005004394809131.html?) & [Amazon US Link](https://www.amazon.com/dp/B09VB9TS89/)
 
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/Cables/Dupont-Female-BNC.jpg)
 
