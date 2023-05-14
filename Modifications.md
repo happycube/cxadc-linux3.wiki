@@ -1,0 +1,64 @@
+# CX Card Modification
+
+This is a cross-wiki mantained doc.
+
+## The Why & What
+
+CX Cards are very cheep and flexible ADC chips as they can be modifyed for more sampling abbility, signal filtering and connectors can be replaced and so on not only do they use standard parts but stanard footprints for connectors and are also low cost enough to the point of not a high loss if mods fail badly.
+
+## Example 
+
+BNC Mod / Crystal Mod / C31 Mod
+
+<img src="assets/images/CX-Cards/CX-White-Front-Sony-ILCE-7RM3-2023.05.14-01.01.12.jpg"  width="400" height="">
+
+## External Amplificiton 
+
+This is primiary a soft mod as your just connecting an external amplifyer, however you can adjust the physical board compoents for better handling this is a tinker and see thing.
+
+# Crystal Mod
+
+<img src="assets/images/CX-Cards/CX-White-Crystal-Sony-ILCE-7RM3-2023.05.13-13.23.26.jpg"  width="400" height="">
+
+This is the act of replacing the stock crystal with a faster rate crystal, note this crystal needs to be a fundamental type 3rd overtone will sometimes work but at lower rates.
+
+At stock the CX Cards use a `28.63636 Mhz` Crystal, this can be replaced with `40 Mhz` fairly easily.
+
+The max the CX chips support is `48Mhz` to `54Mhz` (acording to the datasheet and testing) though this is rare to work outside the CX23881 version of the chip.
+
+40Mhz Crystal: `ABRACON ABLS2-40.000MHZ-D4YF-T` [Digikey](https://www.digikey.co.uk/en/products/detail/abracon-llc/ABLS2-40-000MHZ-D4YF-T/2001514) / [Farnell](https://uk.farnell.com/abracon/abls2-40-000mhz-d4yf-t/crystal-40mhz-18pf-smd/dp/1885232) (can be sorced from most vendors)
+
+## Cooling Mod
+
+<img src="assets/images/CX-Cards/CX-White-Card-Heatsync-Fan-Mod-Sony-ILCE-7RM3-2023.05.14-01.29.09.jpg"  width="400" height="">
+
+With higher sample rates or just long duration capture more cooling to keep the CX chip at a stable temrpature is required in some cases but best practice in all cases for heat genarating silicon hardware. 
+
+Installation: Clean top of CX Chip with 99.9% IPA, then apply thermal pad or thermal paste, ensure the heatsync does not contact with any electronic componets its best to capton tape the heatsync and or surrounding componetents.
+
+Requirements: [40mm heat sync & fan](https://www.aliexpress.com/item/32370780805.html?) / [Thermal Pad](https://www.aliexpress.com/item/33040781767.html?) / [Thermal Paste](https://www.aliexpress.com/item/1005004187630054.html?) / [Silicone Glue](https://www.aliexpress.com/item/4000959632758.html?) / [Kapton Tape](https://www.aliexpress.com/item/33036160119.html?)
+
+
+# BNC Mod 
+
+<img src="assets/images/CX-Cards/CX-White-BNC-Mod-Sony-ILCE-7RM3-2023.05.13-13.47.03.jpg"  width="400" height="">
+
+<img src="assets/images/CX-Cards/CX-White-Bracket-Sony-ILCE-7RM3-2023.05.14-01.03.15.jpg"  width="400" height="">
+
+Blue cards come with BNCs but are not the most optimal cards, white cards come with RCA (both have S-Video or Y/C as well) as there is drop-in replacements avalible.
+
+This requires de-soldering wicking & flush cutters, 
+
+The stock metal bracket will also need expanding by 1-2mm.
+
+A Dremal with an small sanding bit or and a cutting wheel, or fine metal file is required for this.
+
+[Drop-In BNC Replacement](https://www.aliexpress.com/item/32872810479.html?)
+
+# Conformal Coating Mod 
+
+Conformal coating is a layer of insulation this can provide light signal proofing and water/corrision and debris protection.
+
+# LPF (Low Pass Filter) Mod
+
+By adjusting low pass filtering you can, get a softer or sharper look to images, this mainly applys to LD or LaserDiscs for capture however so tape users can mostly ignore this segment.

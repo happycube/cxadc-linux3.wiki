@@ -16,5 +16,6 @@
 
 ## Upgrades & Modifications 
 
+- [Modifications List](Modifications)
 - [Tony's Hardware Modification Guide](https://github.com/tandersn/cxadc-hw-mod/wiki)
 - [Crystal Upgrades](Crystal-Upgrades)
