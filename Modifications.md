@@ -8,7 +8,7 @@ CX Cards are very cheep and flexible ADC chips as they can be modifyed for more 
 
 ## Example 
 
-BNC Mod / Crystal Mod / C31 Mod
+CX White Card With `C31 Removal Mod` / `BNC Mod` / `Crystal Mod`
 
 <img src="assets/images/CX-Cards/CX-White-Front-Sony-ILCE-7RM3-2023.05.14-01.01.12.jpg"  width="400" height="">
 
@@ -16,9 +16,15 @@ BNC Mod / Crystal Mod / C31 Mod
 
 This is primiary a soft mod as your just connecting an external amplifyer, however you can adjust the physical board compoents for better handling this is a tinker and see thing.
 
+# C31 Removal
+
+<img src="assets/images/CX-Cards/CX-Card-White-C31-Removed-Sony-ILCE-7RM3-2023.05.13-13.23.54.jpg"  width="400" height="">
+
+C31 is a capasitor that bridges the VUMX0 / VMUX1 inputs this causes more issues then anything else and so should be removed by soldering iron or plyers 
+
 # Crystal Mod
 
-<img src="assets/images/CX-Cards/CX-White-Crystal-Sony-ILCE-7RM3-2023.05.13-13.23.26.jpg"  width="400" height="">
+<img src="assets/images/CX-Cards/CX-White-Crystal-Sony-ILCE-7RM3-2023.05.13-13.23.26.jpg"  width="500" height="">
 
 This is the act of replacing the stock crystal with a faster rate crystal, note this crystal needs to be a fundamental type 3rd overtone will sometimes work but at lower rates.
 
@@ -41,9 +47,9 @@ Requirements: [40mm heat sync & fan](https://www.aliexpress.com/item/32370780805
 
 # BNC Mod 
 
-<img src="assets/images/CX-Cards/CX-White-BNC-Mod-Sony-ILCE-7RM3-2023.05.13-13.47.03.jpg"  width="400" height="">
+<img src="assets/images/CX-Cards/CX-White-BNC-Mod-Sony-ILCE-7RM3-2023.05.13-13.47.03.jpg"  width="600" height="">
 
-<img src="assets/images/CX-Cards/CX-White-Bracket-Sony-ILCE-7RM3-2023.05.14-01.03.15.jpg"  width="400" height="">
+<img src="assets/images/CX-Cards/CX-White-Bracket-Sony-ILCE-7RM3-2023.05.14-01.03.15.jpg"  width="200" height="">
 
 Blue cards come with BNCs but are not the most optimal cards, white cards come with RCA (both have S-Video or Y/C as well) as there is drop-in replacements avalible.
 
