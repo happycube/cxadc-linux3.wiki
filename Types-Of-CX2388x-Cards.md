@@ -95,6 +95,15 @@ Front:
 Back:
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800-Back-Low-Res.png)
 
+## CX CX25800 (White Board, RCA, S-Video)
+
+An 2023 Discovered Verient, compataible with CXADC, from the same vendor as the standard CX White cards.
+
+Front:
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800_white.jpg)
+
+
+
 # The CX PCI Cards
 
 These are more complicated due to mass obsolescence of PCI hardware however name brand ones are easy to document.
