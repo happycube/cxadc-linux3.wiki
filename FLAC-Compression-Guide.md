@@ -14,7 +14,7 @@ Capture + FLAC in real time may cause dropped samples if used on older lower end
 
 ## 40mhz 8-bit (Modifyed Card)
 
-    sudo sox -r 40000 -b 8 -c 1 -e unsigned -t raw /dev/cxadc0 -t raw - | flac --fast -16 --sample-rate=35795 --sign=unsigned --channels=1 --endian=little --bps=8 --blocksize=65535 --lax -f - -o media-name-40msps-8bit-cx-card.flac
+    sudo sox -r 40000 -b 8 -c 1 -e unsigned -t raw /dev/cxadc0 -t raw - | flac --fast -16 --sample-rate=40000 --sign=unsigned --channels=1 --endian=little --bps=8 --blocksize=65535 --lax -f - -o media-name-40msps-8bit-cx-card.flac
 
 ## 14.3mhz 16-bit 
 
@@ -26,7 +26,7 @@ Capture + FLAC in real time may cause dropped samples if used on older lower end
 
 ## 20mhz 16-bit (Modifyed Card)
 
-    sudo sox -r 20000 -b 16 -c 1 -e unsigned -t raw /dev/cxadc0 -t raw - | flac --fast -16 --sample-rate=17898 --sign=unsigned --channels=1 --endian=little --bps=16 --blocksize=65535 --lax -f - -o media-name-20msps-16bit-cx-card.flac
+    sudo sox -r 20000 -b 16 -c 1 -e unsigned -t raw /dev/cxadc0 -t raw - | flac --fast -16 --sample-rate=20000 --sign=unsigned --channels=1 --endian=little --bps=16 --blocksize=65535 --lax -f - -o media-name-20msps-16bit-cx-card.flac
 
 
 # Post Capture FLAC compression:
