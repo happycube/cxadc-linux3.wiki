@@ -14,7 +14,7 @@ CX White Card With `C31 Removal Mod` / `BNC Mod` / `Crystal Mod`
 
 ## External Amplificiton 
 
-<img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/CX-White-Front-Sony-ILCE-7RM3-2023.05.14-01.01.12.jpg" width="400" height="">
+<img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/Analog-Devices-ADV8367-RMS-Sony-ILCE-6000-2023.03.08-21.19.49.JPG" width="400" height="">
 
 The Analog Devices AD8367 is todays go-to option as its small and low power enough to run internally inside a VCR for example.
 
