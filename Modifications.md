@@ -2,6 +2,10 @@
 
 This is a cross-wiki mantained doc.
 
+## YouTube Video
+
+[![CX-Card-Modification-Guide](https://img.youtube.com/vi/O8pYwFwY9VY/0.jpg)](https://www.youtube.com/watch?v=O8pYwFwY9VY)
+
 ## The Why & What
 
 CX Cards are very cheep and flexible ADC chips as they can be modifyed for more sampling abbility, signal filtering and connectors can be replaced and so on not only do they use standard parts but stanard footprints for connectors and are also low cost enough to the point of not a high loss if mods fail badly.
