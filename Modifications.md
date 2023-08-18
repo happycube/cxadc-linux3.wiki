@@ -2,6 +2,10 @@
 
 This is a cross-wiki mantained doc.
 
+## YouTube Video
+
+[![CX-Card-Modification-Guide](https://img.youtube.com/vi/O8pYwFwY9VY/0.jpg)](https://www.youtube.com/watch?v=O8pYwFwY9VY)
+
 ## The Why & What
 
 CX Cards are very cheep and flexible ADC chips as they can be modifyed for more sampling abbility, signal filtering and connectors can be replaced and so on not only do they use standard parts but stanard footprints for connectors and are also low cost enough to the point of not a high loss if mods fail badly.
@@ -13,6 +17,12 @@ CX White Card With `C31 Removal Mod` / `BNC Mod` / `Crystal Mod`
 <img src="assets/images/CX-Cards/CX-White-Front-Sony-ILCE-7RM3-2023.05.14-01.01.12.jpg"  width="400" height="">
 
 ## External Amplificiton 
+
+<img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/Analog-Devices-ADV8367-RMS-Sony-ILCE-6000-2023.03.08-21.19.49.JPG" width="400" height="">
+
+The Analog Devices AD8367 is todays go-to option as its small and low power enough to run internally inside a VCR for example.
+
+[AD8367 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/AD8367.pdf) / [AliExpress Link](https://www.aliexpress.com/item/32860308324.html) / [4.5v AA Battery Holder](https://www.aliexpress.com/item/4001194487990.html) / [Wiki Setup Link](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup)
 
 This is primiary a soft mod as your just connecting an external amplifyer, however you can adjust the physical board compoents for better handling this is a tinker and see thing.
 
@@ -32,7 +42,7 @@ At stock the CX Cards use a `28.63636 Mhz` Crystal, this can be replaced with `4
 
 The max the CX chips support is `48Mhz` to `54Mhz` (acording to the datasheet and testing) though this is rare to work outside the CX23881 version of the chip.
 
-40Mhz Crystal: `ABRACON ABLS2-40.000MHZ-D4YF-T` [Digikey](https://www.digikey.co.uk/en/products/detail/abracon-llc/ABLS2-40-000MHZ-D4YF-T/2001514) / [Farnell](https://uk.farnell.com/abracon/abls2-40-000mhz-d4yf-t/crystal-40mhz-18pf-smd/dp/1885232) (can be sorced from most vendors)
+The 40Mhz Crystal: [Generic 40mhz Fundamental](https://www.aliexpress.com/item/1005004606214571.html?) or `ABRACON ABLS2-40.000MHZ-D4YF-T` [Digikey](https://www.digikey.co.uk/en/products/detail/abracon-llc/ABLS2-40-000MHZ-D4YF-T/2001514) / [Farnell](https://uk.farnell.com/abracon/abls2-40-000mhz-d4yf-t/crystal-40mhz-18pf-smd/dp/1885232) (can be sorced from most vendors)
 
 ## Cooling Mod
 
