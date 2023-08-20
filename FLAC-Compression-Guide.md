@@ -1,12 +1,15 @@
 # Usage Notes
 
+
 You may add the `--ogg` flag but due to a recent update to FLAC, this is no longer a requirement. (2022)
 
 **Replace "media-name" with what you want to name your recording**, data information is already added to the output for convenience.
 
 Capture + FLAC in real time may cause dropped samples if used on older lower end systems or slow storage devices.
 
+
 # Rounded sample rates for FLAC 
+
 
 **Note:** the Fsc rate of the CX Chips output is based on the NTSC composite spec, though this does not really apply to the RF capture side of things whether you're capturing an NTSC or PAL signal, it's just noted due to VHS-Decode having the `-f 8fsc` `-f 10fsc` `-f 5fsc` `-f 4fsc` sample rate input frequency options.
 
@@ -20,7 +23,9 @@ The convention used for FLAC compression is raw sample rate divided by 1000 so t
 
 17898 for 17.8mhz 16-bit (5fsc)
 
+
 # Resampling Scripts 
+
 
 Thanks to Tony we have several [re-sampling scripts](https://github.com/tandersn/GNRC-Flowgraphs) & a breakdown of how to use [GNU radio](https://github.com/tandersn/GNRC-Flowgraphs/wiki).
 
@@ -49,6 +54,7 @@ Thanks to Tony we have several [re-sampling scripts](https://github.com/tandersn
 
 # Post Capture FLAC compression:
 
+
 ## 28mhz 8-bit
 
     flac --best --sample-rate=28636 --sign=unsigned --channels=1 --endian=little --bps=8 -f input.u8 -o "media-name-28msps-8bit-cx-card.flac"
@@ -70,7 +76,9 @@ Thanks to Tony we have several [re-sampling scripts](https://github.com/tandersn
 
     flac --best --sample-rate=20000 --sign=unsigned --channels=1 --endian=little --bps=16 -f input.u16 -o "media-name-20msps-16bit-cx-card.flac"
 
+
 # Windows Compression Bash Scripts 
+
 
 Simple `.bat` scripts for batch and drag and drop use.
 
