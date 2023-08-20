@@ -1,6 +1,6 @@
 ## History of the "CX Chips"
 
-There are many companies that used the CX2388x line of chips over the 2000s for their purpose as a TV/AV decoder. However, with the advent of better hardware, some old-stock chips today have been re-flowed and or taken from old stock to make the wildly-available variants we have today. The models sold on AliExpress are intended as capture/display cards for composite/S-Video equipment (aimed at medical users; ultrasound machines in particular?).
+There are many companies that used the CX2388x line of chips over the 2000s for their purpose as a TV/AV decoder. However, with the advent of better hardware, some old-stock chips today have been re-flowed and or taken from old stock to make the widely-available variants we have today. The models sold on AliExpress are intended as capture/display cards for composite/S-Video equipment (aimed at medical users; ultrasound machines in particular?).
 
 **Note!** cx23885 and cx23888 are incompatible chips. Those are newer, native PCIe designs -- they can be identified by their lack of PCI-to-PCIe bridge chip.
 
