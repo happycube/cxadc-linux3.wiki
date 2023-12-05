@@ -1,22 +1,84 @@
 # CX Card Modification
 
+
 This is a cross-wiki mantained doc.
+
 
 ## YouTube Video
 
+
 [![CX-Card-Modification-Guide](https://img.youtube.com/vi/O8pYwFwY9VY/0.jpg)](https://www.youtube.com/watch?v=O8pYwFwY9VY)
+
 
 ## The Why & What
 
+
 CX Cards are very cheep and flexible ADC chips as they can be modifyed for more sampling abbility, signal filtering and connectors can be replaced and so on not only do they use standard parts but stanard footprints for connectors and are also low cost enough to the point of not a high loss if mods fail badly.
 
+
 ## Example 
+
 
 CX White Card With `C31 Removal Mod` / `BNC Mod` / `Crystal Mod`
 
 <img src="assets/images/CX-Cards/CX-White-Front-Sony-ILCE-7RM3-2023.05.14-01.01.12.jpg"  width="400" height="">
 
-## External Amplificiton 
+
+CX White Card With `Cooling Mod` / `C31 Removal Mod` / `BNC Mod` / `External Clock Mod`
+
+<img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Heatsync-Jig-Horisontal-SMA-Jitterbug.jpg"  width="400" height=""><img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Jig-Horisontal-SMA-Jitterbug.jpg"  width="400" height="">
+
+
+## External Clock Mod 
+
+
+- Software Defined Crystal Rate
+- Improved Signal to Noise 
+- Hardware Syncroniced Muli-Card Capture
+- Hardware Synchronised Linear/Baseband Audio Capture
+
+The most advanced mod avalible today, using an external cystal timing source we can have drift free capture with 2-4 CX Cards and audio feeds.
+
+This allows duel channel video formats such as Betacam to be captured, or Video FM + HiFi FM + Linear for many outher formats like VHS or Betamax.
+
+Possible thanks to [cxadc-clock-generator-audio-adc](https://gitlab.com/wolfre/cxadc-clock-generator-audio-adc) By Rene Wolf
+
+External crystal timing via 2 additional PCB boards, a Jig with an SMA and Mainboard has allowed for under 50USD multi card sync, using 2 or more CX Cards alongside a extra input for synbcroised Linear/Refrance audio capture also has a extra input for headswiching timing signals.
+
+
+- [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) as the interface and control board.
+
+- [Adafruit Si5351A](https://www.adafruit.com/product/2045) for genarating the shared clock source with 5 potential inputs.
+
+- [PCM1802](https://www.ti.com/product/PCM1802) ADC for L/R input Linear/HiFi audio capture.
+
+<img src="assets/images/Hardware/External-Clock-CX-Card/CX-Clock-Mainboard-Top.jpg" width="400" height="">
+<img src="assets/images/Hardware/External-Clock-CX-Card/CX-Clock-Si5351A-Bottom.jpg" width="400" height="">
+<img src="assets/images/Hardware/External-Clock-CX-Card/CX-Clock-PCM1802-Bottom.jpg" width="400" height="">
+
+
+
+<img src="assets/images/Hardware/External-Clock-CX-Card/cxadc-clock-generator-audio-adc-mainboard-assembled-fully-sma-marked.jpg" width="400" height="">
+<img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Jig-Horisontal-SMA-Jitterbug.jpg" width="442" height="">
+
+<img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Heatsync-Jig-Horisontal-SMA-Jitterbug.jpg" width="442" height="">
+
+Audio Inputs and Headswitch Input is on a dedicated bracket you can 3D print.
+
+<img src="assets/images/Hardware/External-Clock-CX-Card/cxadc-clock-generator-audio-adc-pc-connections.png" width="400" height="">
+
+
+## Clock Speed & Audio is controlled by a CLI application 
+
+USB Connection to Pi Pico provides control and audio feed.
+
+<img src="assets/images/Hardware/External-Clock-CX-Card/device-cxclock-alsamixer-debugmute.png" width="600" height="">
+
+<img src="assets/images/Hardware/External-Clock-CX-Card/device-cxclock-alsamixer.png" width="600" height="">
+
+
+# External Amplificiton 
+
 
 <img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/Analog-Devices-ADV8367-RMS-Sony-ILCE-6000-2023.03.08-21.19.49.JPG" width="400" height="">
 
@@ -26,13 +88,20 @@ The Analog Devices AD8367 is todays go-to option as its small and low power enou
 
 This is primiary a soft mod as your just connecting an external amplifyer, however you can adjust the physical board compoents for better handling this is a tinker and see thing.
 
+
 # C31 Removal
+
+- Improved Signal to Noise
 
 <img src="assets/images/CX-Cards/CX-Card-White-C31-Removed-Sony-ILCE-7RM3-2023.05.13-13.23.54.jpg"  width="400" height="">
 
 C31 is a capasitor that bridges the VUMX0 / VMUX1 inputs this causes more issues then anything else and so should be removed by soldering iron or plyers 
 
+
 # Crystal Mod
+
+- Faster Sampling Rate
+- Improved Signal to Noise
 
 <img src="assets/images/CX-Cards/CX-White-Crystal-Sony-ILCE-7RM3-2023.05.13-13.23.26.jpg"  width="500" height="">
 
