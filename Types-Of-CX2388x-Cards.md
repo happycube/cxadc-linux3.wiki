@@ -14,7 +14,7 @@ PCIe card connector layout:
 
 ## CX White Card (RCA, S-Video)
 
-https://www.aliexpress.com/item/1005003461248897.html
+https://www.aliexpress.com/item/1005006079785129.html?
 
 Conexant Chip: CX23883-39
 PCIe 1x Bridge: ITE IT8893E 1228-FXA SC008B
