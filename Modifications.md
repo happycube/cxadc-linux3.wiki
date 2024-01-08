@@ -95,7 +95,7 @@ This is primiary a soft mod as your just connecting an external amplifyer, howev
 
 <img src="assets/images/CX-Cards/CX-Card-White-C31-Removed-Sony-ILCE-7RM3-2023.05.13-13.23.54.jpg"  width="400" height="">
 
-C31 is a capasitor that bridges the VUMX0 / VMUX1 inputs this causes more issues then anything else and so should be removed by soldering iron or plyers 
+C31 is a capacitor that bridges the VUMX0 / VMUX1 inputs this causes more issues then anything else and so should be removed by soldering iron or plyers 
 
 
 # Crystal Mod
