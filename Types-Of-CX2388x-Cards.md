@@ -4,7 +4,9 @@ There are many companies that used the CX2388x line of chips over the 2000s for 
 
 **Note!** cx23885 and cx23888 are incompatible chips. Those are newer, native PCIe designs -- they can be identified by their lack of PCI-to-PCIe bridge chip.
 
+
 # Current PCIe Cards:
+
 
 PCIe card connector layout:
 
@@ -12,9 +14,27 @@ PCIe card connector layout:
 1. The middle (RCA or BNC) is vmux1
 1. The last (S-Video) is vmux2
 
-## CX White Card (RCA, S-Video)
 
-https://www.aliexpress.com/item/1005006079785129.html?
+## CX White Card CX25800 (RCA, S-Video)
+
+
+https://www.aliexpress.com/item/1005006079785129.html
+
+Conexant Chip: CX25800-11Z
+PCIe 1x Bridge: ITE IT8893E 1228-FXA SC008B
+
+![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800_white.jpg)
+
+
+The latest new variant of white card with the ITE IT8893E 1228-FXA SC008B bridge chips found in 2023 with about the same if not slightly better noise profile then the CX23883-39 cards, these cards are the defacto from some sellers as of 2024.
+
+Notably these cards can do 48mhz, 54mhz, and have in some cases got upto 57mhz crystal rates.
+
+
+## CX White Card Old (RCA, S-Video)
+
+
+https://www.aliexpress.com/item/1005006079785129.html (used to sell)
 
 Conexant Chip: CX23883-39
 PCIe 1x Bridge: ITE IT8893E 1228-FXA SC008B
@@ -48,6 +68,7 @@ It has both sets of capacitors and terminators involved in the circuit.
 
 I find it is odd that they installed C58/L11/R25 though?!?!?!
 
+
 ## CX Blue Card (BNC, BNC, S-Video)
 
 https://www.aliexpress.com/item/4001286595482.html
@@ -63,7 +84,9 @@ Picture Front:
 Picture Back:
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/CX-Blue-Back-High-Res-Sony-ILCE-7RM3-2022.05.20-22.52.59.png)
 
+
 ## CX Green Card (RCA, RCA, S-Video)
+
 
 https://www.aliexpress.com/item/1005003092946304.html
 
@@ -78,14 +101,16 @@ Picture Back:
 
 Image Credit: Ali1234
 
+
 ## CX CX25800 (Blue Board, RCA, S-Video)
+
 
 An 2022 discovered variant, with more testing needed and costing 2x more then most CX cards at the 60-75USD range. These cards also have raw capture modes and are being tested so far with good results.
 
 Conexant Chip: CX23800-117
 PCIe 1x Bridge: ITE IT8892E 1228-FXA SC00AB
 
-Note: These cards use the small form factor SMD XTAL OSC2 crystal typ
+Note: These cards use the small form factor SMD XTAL OSC2 crystal type.
 
 Front:
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800-Front-Medium-Res.png)
@@ -93,20 +118,16 @@ Front:
 Back:
 ![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800-Back-Low-Res.png)
 
-## CX CX25800 (White Board, RCA, S-Video)
-
-A 2023 discovered variant, compatible with CXADC, from the same vendor as the standard CX White cards.
-
-Front:
-![](https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/cx25800_white.jpg)
-
 
 
 # The CX PCI Cards
 
+
 These are more complicated due to mass obsolescence of PCI hardware. However, name-brand ones are easy to document.
 
+
 ## BlackBird PCI
+
 
 Conexant Chip: CX23880-19
 
@@ -116,7 +137,9 @@ Picture Front:
 Picture Back:
 ![](assets/images/CX-Cards/)
 
+
 ## WinFast DVT2000 H
+
 
 Conexant Chip: CX23881-39
 
@@ -126,7 +149,9 @@ Picture Front:
 Picture Back:
 ![](assets/images/CX-Cards/)
 
+
 ## PixelView PlayTV Pro Ultra
+
 
 Pictures
 
