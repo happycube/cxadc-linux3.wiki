@@ -61,7 +61,7 @@ Thanks to Tony we have several [re-sampling scripts](https://github.com/tandersn
 
 ## 40mhz 8-bit (Modified Card)
 
-    flac --best --sample-rate=40000 --sign=unsigned --channels=1 --endian=little --bps=8 -f input.u16 -o "media-name-40msps-8bit-cx-card.flac"
+    flac --best --sample-rate=40000 --sign=unsigned --channels=1 --endian=little --bps=8 -f input.u8 -o "media-name-40msps-8bit-cx-card.flac"
 
 ## 14.3mhz 16-bit 
 
