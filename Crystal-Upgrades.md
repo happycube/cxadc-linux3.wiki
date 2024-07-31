@@ -15,6 +15,8 @@ Below is a list verified and tested by Tony Anderson and others who has been wor
 ## List of tested working crystals:
 
 
+[Generic 40mhz Crystal](https://s.click.aliexpress.com/e/_DeswjUb)
+
 Native SMD crystal on current PCIe 1x cards is a `HC-49/US` type
 
 `40MHz` - ABRACON ABLS2-40.000MHZ-D4YF-T 18pF 30ppm `HC-49/US` (Found by Harry Munday)
@@ -33,7 +35,7 @@ Upto 57mhz has been tested possible with the chipset but 40mhz has been achievab
 # Clockgen Mod 
 
 
-Using a Pi Pico you can software define 28/40/50/54 and higher but requires a restart each time, this method also allows for multiple cards to be synchronised together with external hardware such as an ADC for capturing standard audio signals.
+Using a Pi Pico you can software define 28/40/50/54 and higher but requires a restart each time, this method also allows for multiple cards to be synchronised together with external hardware such as an audio PCM1802 ADC for capturing standard baseband audio signals.
 
 
 # Page End
