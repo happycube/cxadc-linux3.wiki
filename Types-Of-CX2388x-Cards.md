@@ -20,17 +20,20 @@ This list is ongoing, if you have any cards that are not documented please email
 PCIe card connector layout:
 
 1. The first (RCA or BNC) is vmux0
-1. The middle (RCA or BNC) is vmux1
-1. The last (S-Video) is vmux2
+2. The middle (RCA or BNC) is vmux1
+3. The last (S-Video) is vmux2
 
 
 ## CX White Card CX25800 (RCA, S-Video)
 
 
+> [!TIP]
+> This is the most current and recommended card to use! 
+
 > [!NOTE]
 > If you look for CX23881 you will only find the CX25800 white card versions, they are better ICs but confirm with sellers before ordering.
 
-[AliExpress Link](https://www.aliexpress.com/w/wholesale-CX23881.html?spm=a2g0o.productlist.search.0)
+[AliExpress White Card Link](https://s.click.aliexpress.com/e/_DFkqxiR)
 
 Conexant Chip: `CX25800-11Z`
 
@@ -50,8 +53,6 @@ C80 = 470nf (0.5100uf Tested)
 
 ## CX White Card Old (RCA, S-Video)
 
-
-https://www.aliexpress.com/item/1005006079785129.html (used to sell)
 
 Conexant Chip: `CX23883-39`
 
@@ -92,7 +93,7 @@ I find it is odd that they installed C58/L11/R25 though?!?!?!
 ## CX Blue Card (BNC, BNC, S-Video)
 
 
-https://www.aliexpress.com/item/4001286595482.html
+[AliExpress Blue Card Link](https://s.click.aliexpress.com/e/_DD6ZtTZ)
 
 Conexant Chip: `CX23880-1`
 
@@ -108,10 +109,9 @@ Picture Back:
 
 <img src="https://github.com/happycube/cxadc-linux3/wiki/assets/images/CX-Cards/CX-Blue-Back-High-Res-Sony-ILCE-7RM3-2022.05.20-22.52.59.png" width="600" height="">
 
+
 ## CX Green Card (RCA, RCA, S-Video)
 
-
-https://www.aliexpress.com/item/1005003092946304.html
 
 Conexant Chip: `CX23880-19`
 PCIe 1x Bridge: `ITE IT8892E 1222-FXA NCEAAB`
