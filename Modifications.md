@@ -78,16 +78,47 @@ USB Connection to Pi Pico provides control and audio feed.
 <img src="assets/images/Hardware/External-Clock-CX-Card/device-cxclock-alsamixer.png" width="600" height="">
 
 
-# External Amplification 
+
+# External Amplification
 
 
-<img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/Analog-Devices-ADV8367-RMS-Sony-ILCE-6000-2023.03.08-21.19.49.JPG" width="400" height="">
 
-The Analog Devices AD8367 is todays go-to option as its small and low power enough to run internally inside a VCR for example.
+The CX chips have an internal digital gain amplifier, which if used, can generate unwanted self noise. To mitigate this, you may use an external amplifier to increase the amplitude before it gets to the card, this can also compensate for longer cabling if unavoidable.
 
-[AD8367 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/AD8367.pdf) / [AliExpress Link](https://www.aliexpress.com/item/32860308324.html) / [4.5v AA Battery Holder](https://www.aliexpress.com/item/4001194487990.html) / [Wiki Setup Link](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup)
+An amplifier is an affordable way to negate the issue and is a soft mod (via SMA cables soldered internally or soldered directly to bulkheads mounted on your VCR) to the capture chain in most setups for tape formats, and can even be powered by a VCRs internal 5V or 12V connections.
 
-This is primary a soft mod as your just connecting an external amplifier, however you can adjust the physical board components for better handling this is a tinker and see thing.
+The ADA4857 board also provides a way to better match the impedance of the test point and put less load on it. The cx card by default is designed around capturing composite video signals with stronger signal levels which is not optimal and the extra load on the vcr amplifier caused by this can also potentially lead to some distortion on the output or other issues. (Analog video transmission is designed around 75 ohm impedance load).
+
+| (Current) [ADA4857](https://gitlab.com/wolfre/vhs-rf-amp-ada4857) Dual Channel Amplifier   | (Old) [AD8367](https://www.analog.com/media/en/technical-documentation/data-sheets/AD8367.pdf) AGC Amplifier               |
+| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| <img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/AD8367-Amplifyer-Breakdown-v1.png" width="400" height=""> | <img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/Analog-Devices-ADV8367-RMS-Sony-ILCE-6000-2023.03.08-21.19.49.JPG" width="400" height=""> |
+
+
+## ADA4857
+
+
+The dual channel ADA4857 IC based amplifier board is has been designed to work well with the high impedance output from the VCR head amplifiers, ideal for CX Card based setups with stock 75ohm termination providing fixed gain amplification.
+
+
+> [!TIP]
+> Do not use PCBway for less then 5 unit orders, you will pay 3 times more then KoFi for a single built amplifyer. 
+
+Order Links: [ADA4857 KoFi](https://ko-fi.com/s/757bc4adbd) & [ADA4857 PCBway](https://www.pcbway.com/project/shareproject/ADA4857_Amplifyer_08b179d9.html)
+
+
+## AD8367
+
+
+> [!NOTE]
+> The AD8367 is no longer recommended as the input termination is internal to the IC, making it hard to modify to suit and match impedance for a VCR and the default 200ohm is often not optimal on all decks, if having issues please use the ADA4857 instead.
+
+
+> [!CAUTION]  
+> The AD8367 boards are 3-5v range only if voltage is 6-12v+ a buck boost converter or regulator to lower the voltage will be required.
+> Jumper configuration in automatic gain mode "AGC" is both pairs with jumpers as shown in image.
+
+[AD8367 with Pot AliExpress Link](https://s.click.aliexpress.com/e/_DkNkmkT) / [4.5v AA Battery Holder](https://s.click.aliexpress.com/e/_DdvAVK3)
+
 
 
 # C31 Removal
@@ -114,19 +145,32 @@ At stock the CX Cards use a `28.63636 Mhz` Crystal, this can be replaced with `4
 
 The max the CX chips support is `48Mhz` to `54Mhz` (according to the datasheet and testing) though this is rare to work outside the CX23881 version of the chip.
 
-The 40Mhz Crystal: [Generic 40mhz Fundamental](https://www.aliexpress.com/item/1005004606214571.html?) or `ABRACON ABLS2-40.000MHZ-D4YF-T` [Digikey](https://www.digikey.co.uk/en/products/detail/abracon-llc/ABLS2-40-000MHZ-D4YF-T/2001514) / [Farnell](https://uk.farnell.com/abracon/abls2-40-000mhz-d4yf-t/crystal-40mhz-18pf-smd/dp/1885232) (can be sorced from most vendors)
+[Generic 40mhz Fundamental](https://s.click.aliexpress.com/e/_DCCvw4L)
+
+`ABRACON ABLS2-40.000MHZ-D4YF-T` [Digikey](https://www.digikey.co.uk/en/products/detail/abracon-llc/ABLS2-40-000MHZ-D4YF-T/2001514) / [Farnell](https://uk.farnell.com/abracon/abls2-40-000mhz-d4yf-t/crystal-40mhz-18pf-smd/dp/1885232) (can be sourced from most vendors)
+
 
 
 ## Cooling Mod
 
 
+> [!NOTE]  
+> This mod helps improve stability and lifespan of any parts, the cooler something runs the better.
+
 <img src="assets/images/CX-Cards/CX-White-Card-Heatsync-Fan-Mod-Sony-ILCE-7RM3-2023.05.14-01.29.09.jpg"  width="400" height="">
 
-With higher sample rates or just long duration capture more cooling to keep the CX chip at a stable temperature is required in some cases but best practice in all cases for heat generating silicon hardware. 
+With higher sample rates or just long duration capture more cooling may be required to keep the CX chip at a stable temperature.
 
-Installation: Clean top of CX Chip with 99.9% IPA, then apply thermal pad or thermal paste, ensure the heatsinks does not contact with any electronic components its best to capton tape the heatsinks and or surrounding components.
+Installation: 
 
-Requirements: [40mm heat sync & fan](https://www.aliexpress.com/item/32370780805.html?) / [Thermal Pad](https://www.aliexpress.com/item/33040781767.html?) / [Thermal Paste](https://www.aliexpress.com/item/1005004187630054.html?) / [Silicone Glue](https://www.aliexpress.com/item/4000959632758.html?) / [Kapton Tape](https://www.aliexpress.com/item/33036160119.html?)
+- Clean top of CX Chip with 99.9% IPA
+- Apply thermal pad or thermal paste.
+- Ensure conductive heatsinks does not contact with any electronic components it's best to capton tape the heatsinks and or surrounding components.
+
+- [Soldering Iron with Bevel/Chisel Tip, Flux, 60/40 Solder](https://github.com/oyvindln/vhs-decode/wiki/Hardware-Installation-Guide#helpful-videos-for-absolute-beginners)
+- [40x40mm heat sync & fan](https://s.click.aliexpress.com/e/_Dl2d1Aj) 
+- [Thermal Pad](https://s.click.aliexpress.com/e/_DkM0oAn) / [Thermal Paste](https://s.click.aliexpress.com/e/_DFBt7GX)
+- [Silicone Glue](https://s.click.aliexpress.com/e/_DeHcwj1)
 
 
 # BNC Mod 
@@ -149,13 +193,13 @@ A Dremel with an small sanding bit or and a cutting wheel, or fine metal file is
 # Conformal Coating Mod 
 
 
-Conformal coating is a layer of insulation this can provide light signal proofing and water/corrision and debris protection.
+Conformal coating is a layer of insulation this can provide light signal proofing and water/corrosion and debris protection.
 
 
-# LPF (Low Pass Filter) Mod
+# LPF (Low Pass Filter) Mod - LaserDisc Users
 
 
-By adjusting low pass filtering you can, get a softer or sharper look to images, this mainly applys to LD or LaserDiscs for capture however so tape users can mostly ignore this segment.
+By adjusting low pass filtering you can, get a softer or sharper look to images, this mainly applies to LD or LaserDiscs for capture however so tape users can mostly ignore this segment.
 
 [Tony's Hardware Mod Wiki](https://github.com/tandersn/cxadc-hw-mod/wiki)
 
