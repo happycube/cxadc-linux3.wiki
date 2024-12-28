@@ -29,7 +29,7 @@ CX White Card With `Cooling Mod` / `C31 Removal Mod` / `BNC Mod` / `External Clo
 <img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Heatsync-Jig-Horisontal-SMA-Jitterbug.jpg"  width="400" height=""><img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Jig-Horisontal-SMA-Jitterbug.jpg"  width="400" height="">
 
 
-## External Clock Mod 
+## Clockgen Mod - External Clock
 
 
 - Software Defined Crystal Rate
