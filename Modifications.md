@@ -15,6 +15,8 @@ This is a cross-wiki maintained doc.
 
 CX Cards are very cheep and flexible ADC chips as they can be modified for more sampling ability, signal filtering and connectors can be replaced and so on not only do they use standard parts but standard footprints for connectors and are also low cost enough to the point of not a high loss if mods fail badly.
 
+It is recommended to give this [Tools Guide](https://github.com/oyvindln/vhs-decode/wiki/Hardware-Installation-Guide#helpful-videos-for-absolute-beginners) a read!
+
 
 ## Example 
 
@@ -26,11 +28,17 @@ CX White Card With `C31 Removal Mod` / `BNC Mod` / `Crystal Mod`
 
 CX White Card With `Cooling Mod` / `C31 Removal Mod` / `BNC Mod` / `External Clock Mod`
 
-<img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Heatsync-Jig-Horisontal-SMA-Jitterbug.jpg"  width="400" height=""><img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Jig-Horisontal-SMA-Jitterbug.jpg"  width="400" height="">
+<img src="assets/cxadc-clockgen-mod/Clockgen_Card_Back_Sony_ILCE-6000_2024.12.01_02.25.52.jpg" width="400" height="">
+
+<img src="assets/cxadc-clockgen-mod/Clockgen_CX_Card_Heatsync_Sony_ILCE-6000_2024.12.01_02.24.45.jpg
+"  width="400" height="">
+> SMA input on the JIG provides the external clock source input.
 
 
 ## Clockgen Mod - External Clock
 
+
+[Clockgen Mod Wiki](https://github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod) |  [Premade Clockgen Bits & Kits](https://ko-fi.com/harrypm/shop)
 
 - Software Defined Crystal Rate
 - Improved Signal to Noise 
@@ -41,8 +49,6 @@ The most advanced mod available today, using an external crystal timing source w
 
 This allows duel channel video formats such as Betacam to be captured, or Video FM + HiFi FM + Linear for many other formats like VHS or Betamax.
 
-Possible thanks to [cxadc-clock-generator-audio-adc](https://gitlab.com/wolfre/cxadc-clock-generator-audio-adc) By Rene Wolf
-
 External crystal timing via 2 additional PCB boards, a Jig with an SMA and Mainboard has allowed for under 50USD multi card sync, using 2 or more CX Cards alongside a extra input for synchronised Linear/Reference audio capture also has a extra input for headswiching timing signals.
 
 
@@ -52,20 +58,27 @@ External crystal timing via 2 additional PCB boards, a Jig with an SMA and Mainb
 
 - [PCM1802](https://www.ti.com/product/PCM1802) ADC for L/R input Linear/HiFi audio capture.
 
-<img src="assets/images/Hardware/External-Clock-CX-Card/CX-Clock-Mainboard-Top.jpg" width="400" height="">
-<img src="assets/images/Hardware/External-Clock-CX-Card/CX-Clock-Si5351A-Bottom.jpg" width="400" height="">
-<img src="assets/images/Hardware/External-Clock-CX-Card/CX-Clock-PCM1802-Bottom.jpg" width="400" height="">
+| Old V1 Clockgen PCB | V2 Current clockgen PCB |
+|---------------------|-------------------------|
+| <img src="assets/images/Hardware/External-Clock-CX-Card/cxadc-clock-generator-audio-adc-mainboard-assembled-fully-sma-marked.jpg" width="400" height=""> | <img src="assets/cxadc-clockgen-mod/Clockgen_Mainboard_Gen_2_Sony_ILCE-7RM3_2025.01.18_22.40.33.jpg" width="490" height=""> | 
+
+Audio Inputs and Head switch Input is on a dedicated bracket you can 3D print but modifyed metal is better suited. 
+
+<img src="assets/cxadc-clockgen-mod/Sony_ILCE-7RM3_2024.04.25_21.40.36.jpg" width="600" height="">
 
 
+## Full Clockgen Set
 
-<img src="assets/images/Hardware/External-Clock-CX-Card/cxadc-clock-generator-audio-adc-mainboard-assembled-fully-sma-marked.jpg" width="400" height="">
-<img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Jig-Horisontal-SMA-Jitterbug.jpg" width="442" height="">
 
-<img src="assets/images/Hardware/External-Clock-CX-Card/CX-White-Card-Heatsync-Jig-Horisontal-SMA-Jitterbug.jpg" width="442" height="">
+<img src="assets/cxadc-clockgen-mod/Clockgen_Complete_Gen_2_Sony_ILCE-7RM3_2025.01.18_22.44.29.jpg
+" width="600" height="">
 
-Audio Inputs and Head switch Input is on a dedicated bracket you can 3D print or modify a off shelf one.
+> [!NOTE]  
+>Card 0 is normally top, Card 1, Card 2 etc are in decending order of PCIe slot distance from CPU.
 
-<img src="assets/images/Hardware/External-Clock-CX-Card/cxadc-clock-generator-audio-adc-pc-connections.png" width="400" height="">
+<img src="assets/cxadc-clockgen-mod/Clockgen_Inputs_Cropped_Sony_ILCE-7RM3_2024.05.15_21.43.54.jpg
+" width="600" height="">
+
 
 
 ## Clock Speed & Audio is controlled by a CLI application 
@@ -79,6 +92,12 @@ USB Connection to Pi Pico provides control and audio feed.
 
 
 
+## Clockgen Capture is via buffered local server
+
+
+This allows for real-time reliable FLAC encoding of all channels saving time and storage.
+
+
 # External Amplification
 
 
@@ -89,10 +108,9 @@ An amplifier is an affordable way to negate the issue and is a soft mod (via SMA
 
 The ADA4857 board also provides a way to better match the impedance of the test point and put less load on it. The cx card by default is designed around capturing composite video signals with stronger signal levels which is not optimal and the extra load on the vcr amplifier caused by this can also potentially lead to some distortion on the output or other issues. (Analog video transmission is designed around 75 ohm impedance load).
 
-| (Current) [ADA4857](https://gitlab.com/wolfre/vhs-rf-amp-ada4857) Dual Channel Amplifier   | (Old) [AD8367](https://www.analog.com/media/en/technical-documentation/data-sheets/AD8367.pdf) AGC Amplifier               |
-| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
-| <img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/AD8367-Amplifyer-Breakdown-v1.png" width="400" height=""> | <img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/Analog-Devices-ADV8367-RMS-Sony-ILCE-6000-2023.03.08-21.19.49.JPG" width="400" height=""> |
-
+| [ADA4857](https://gitlab.com/wolfre/vhs-rf-amp-ada4857) Dual Channel Amplifier   |         
+| -------------------------------------------------------------------------------- |
+| <img src="https://github.com/oyvindln/vhs-decode/wiki/assets/images/Hardware/AD8367-Amplifyer-Breakdown-v1.png" width="400" height=""> |
 
 ## ADA4857
 
@@ -101,7 +119,7 @@ The dual channel ADA4857 IC based amplifier board is has been designed to work w
 
 
 > [!TIP]
-> Do not use PCBway for less then 5 unit orders, you will pay 3 times more then KoFi for a single built amplifyer. 
+> Do not use PCBway for less then 5 unit orders, you will pay 3 times more then KoFi for a single built amplifier. 
 
 Order Links: [ADA4857 KoFi](https://ko-fi.com/s/757bc4adbd) & [ADA4857 PCBway](https://www.pcbway.com/project/shareproject/ADA4857_Amplifyer_08b179d9.html)
 
@@ -130,9 +148,14 @@ Order Links: [ADA4857 KoFi](https://ko-fi.com/s/757bc4adbd) & [ADA4857 PCBway](h
 
 C31 is a capacitor that bridges the VUMX0 / VMUX1 inputs this causes more issues then anything else and so should be removed by soldering iron or plyers 
 
+> [!WARNING]  
+> Move C31 to C16 if you have a card with a 3rd opening on the bracket then you can easily add a BNC connector!
+
 
 # Crystal Mod
 
+> [!CAUTION]  
+> This was superseeded by the clockgen mod.
 
 - Faster Sampling Rate
 - Improved Signal to Noise
@@ -157,7 +180,13 @@ The max the CX chips support is `48Mhz` to `54Mhz` (according to the datasheet a
 > [!NOTE]  
 > This mod helps improve stability and lifespan of any parts, the cooler something runs the better.
 
-<img src="assets/images/CX-Cards/CX-White-Card-Heatsync-Fan-Mod-Sony-ILCE-7RM3-2023.05.14-01.29.09.jpg"  width="400" height="">
+<img src="assets/images/CX-Cards/CX-White-Card-Heatsync-Fan-Mod-Sony-ILCE-7RM3-2023.05.14-01.29.09.jpg" width="400" height="">
+
+> [!NOTE]  
+> - If using a single card a fan'ed heatsync can work fine.
+> - Slim 40x40mm headsyncs are more ideal for multible cards.
+
+<img src="assets/cxadc-clockgen-mod/Clockgen_CX_Card_Heatsync_Sony_ILCE-6000_2024.12.01_02.24.45.jpg" width="400" height="">
 
 With higher sample rates or just long duration capture more cooling may be required to keep the CX chip at a stable temperature.
 
@@ -167,8 +196,9 @@ Installation:
 - Apply thermal pad or thermal paste.
 - Ensure conductive heatsinks does not contact with any electronic components it's best to capton tape the heatsinks and or surrounding components.
 
-- [Soldering Iron with Bevel/Chisel Tip, Flux, 60/40 Solder](https://github.com/oyvindln/vhs-decode/wiki/Hardware-Installation-Guide#helpful-videos-for-absolute-beginners)
-- [40x40mm heat sync & fan](https://s.click.aliexpress.com/e/_Dl2d1Aj) 
+- [Soldering Iron with Bevel/Chisel Tip, Flux, 60/40 Solder](Hardware-Installation-Guide#helpful-videos-for-absolute-beginners)
+- [40x40mm heatsync](https://s.click.aliexpress.com/e/_c4cWTDWz)
+- [40x40mm heatsync /w fan](https://s.click.aliexpress.com/e/_Dl2d1Aj) 
 - [Thermal Pad](https://s.click.aliexpress.com/e/_DkM0oAn) / [Thermal Paste](https://s.click.aliexpress.com/e/_DFBt7GX)
 - [Silicone Glue](https://s.click.aliexpress.com/e/_DeHcwj1)
 
@@ -187,7 +217,7 @@ The stock metal bracket will also need expanding by 1-2mm.
 
 A Dremel with an small sanding bit or and a cutting wheel, or fine metal file is required for this.
 
-[Drop-In BNC Replacement](https://www.aliexpress.com/item/32872810479.html?)
+[AliExpress 1](https://s.click.aliexpress.com/e/_DESK6C7) / [Amazon US](https://www.amazon.com/dp/B07F9WN3CJ) / [Amazon UK](https://www.amazon.co.uk/dp/B07F9WN3CJ/) / [Walmart Canada](https://www.walmart.ca/en/ip/PRD5NERLGP00LEU) / [OEM DOSIN-801-0073](https://www.lcsc.com/product-detail/RF-Connectors-Coaxial-Connectors_dosinconn-DOSIN-801-0073_C5155164.html)
 
 
 # Conformal Coating Mod 
