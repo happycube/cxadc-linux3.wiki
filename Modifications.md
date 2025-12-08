@@ -70,14 +70,12 @@ Audio Inputs and Head switch Input is on a dedicated bracket you can 3D print bu
 ## Full Clockgen Set
 
 
-<img src="assets/cxadc-clockgen-mod/Clockgen_Complete_Gen_2_Sony_ILCE-7RM3_2025.01.18_22.44.29.jpg
-" width="600" height="">
+<img src="assets/cxadc-clockgen-mod/Clockgen_Complete_Gen_2_Sony_ILCE-7RM3_2025.01.18_22.44.29.jpg" width="600" height="">
 
 > [!NOTE]  
 >Card 0 is normally top, Card 1, Card 2 etc are in decending order of PCIe slot distance from CPU.
 
-<img src="assets/cxadc-clockgen-mod/Clockgen_Inputs_Cropped_Sony_ILCE-7RM3_2024.05.15_21.43.54.jpg
-" width="600" height="">
+<img src="assets/cxadc-clockgen-mod/Clockgen_Inputs_Cropped_Sony_ILCE-7RM3_2024.05.15_21.43.54.jpg" width="600" height="">
 
 
 
